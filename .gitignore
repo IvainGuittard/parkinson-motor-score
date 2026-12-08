@@ -1,0 +1,16 @@
+# Challenge data and generated files
+*.csv
+*.pdf
+
+# Personal notes
+Notes.ipynb
+
+# Environments and tooling
+.venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+pyproject.toml
+uv.lock
+.python-version
